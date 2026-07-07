@@ -148,7 +148,7 @@ generative-image-modelling-toolkit/
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/RadicalAxis/generative-image-modelling-toolkit.git
 cd generative-image-modelling-toolkit
 ```
 
