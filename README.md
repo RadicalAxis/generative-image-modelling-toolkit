@@ -139,8 +139,10 @@ generative-image-modelling-toolkit/
 │
 ├── .gitignore
 ├── README.md
-├── requirements.txt
-└── train.py
+├── cgan.py
+├── dcgan.py
+├── gan.py
+└── requirements.txt
 ```
 
 ## Installation and Usage
@@ -158,20 +160,17 @@ Install the required dependencies:
 pip install -r requirements.txt
 ```
 
-Run the training script:
+Run any of the three training scripts:
 
-```bash
-python train.py
-```
+​```bash
+python gan.py      # Vanilla GAN (MNIST / Fashion-MNIST)
+python dcgan.py     # DCGAN (CIFAR-10)
+python cgan.py      # Conditional GAN (CIFAR-10)
+​```
 
-The CIFAR-10 dataset will be downloaded automatically when the training script is executed.
+The relevant dataset will be downloaded automatically when a script is executed.
 
-The trained generator and discriminator weights are saved after training as:
-
-```text
-checkpoints/generator.pth
-checkpoints/discriminator.pth
-```
+Trained generator and discriminator weights are saved after training under `checkpoints/`.
 
 ## Future Work
 
