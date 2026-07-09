@@ -4,7 +4,9 @@ import torch.nn.functional as F
 from torchvision import datasets, transforms
 from torch.utils.data import DataLoader
 
+
 import matplotlib.pyplot as plt
+import os
 
 
 # ==========================================
@@ -422,12 +424,14 @@ for epoch in range(num_epochs):
 # Save Trained Models
 # ==========================================
 
+os.makedirs("checkpoints", exist_ok=True)
+
 torch.save(
     G.state_dict(),
-    "generator.pth"
+    "checkpoints/generator.pth"
 )
 
 torch.save(
     D.state_dict(),
-    "discriminator.pth"
+    "checkpoints/discriminator.pth"
 )
